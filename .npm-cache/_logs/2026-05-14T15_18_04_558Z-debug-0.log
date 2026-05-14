@@ -1,0 +1,18 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/macbook/Documents/Portfolio Delva/Port/.npmrc
+5 silly config load:file:/Users/macbook/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm config delete cache
+8 verbose argv "config" "delete" "cache"
+9 verbose logfile logs-max:10 dir:/Users/macbook/Documents/Portfolio Delva/Port/.npm-cache/_logs/2026-05-14T15_18_04_558Z-
+10 verbose logfile /Users/macbook/Documents/Portfolio Delva/Port/.npm-cache/_logs/2026-05-14T15_18_04_558Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /Users/macbook/Documents/Portfolio Delva/Port
+13 verbose os Darwin 22.6.0
+14 verbose node v24.15.0
+15 verbose npm  v11.12.1
+16 verbose exit 0
+17 info ok
